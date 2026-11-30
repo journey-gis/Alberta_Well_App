@@ -45,6 +45,13 @@ footer {
     padding-top: 20px;
     font-size: larger;
 }
+.helpscreen {
+    display: grid;
+    grid-template-columns: 1000px 1fr;
+    gap: 20px;
+    height: 700px;
+
+}
 
 #wellMap{
     height: 100%; 
