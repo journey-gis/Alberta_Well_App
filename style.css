@@ -119,7 +119,9 @@ footer {
 .helpcontainer{
   position: relative;
   cursor: pointer;
-  background-color: green;
+  background-color: rgba(180, 180, 180, 0.89);
+  padding-top: 1px;
+  padding-bottom: 1px;
 }
 
 /* Legend content */
